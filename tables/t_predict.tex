@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{How predictable the difference is for one fixed input difference over 256 random windows.}\label{tab:predict}
+\begin{tabular}{lrrr}
+\toprule
+Variant & 2 half-layers & 3 half-layers & 4 half-layers \\
+\midrule
+Static graph, no readout & 99.9 / 0.4 & 99.8 / 0.4 & 99.8 / 0.8 \\
+No readout & 49.7 / 0.4 & 85.1 / 0.8 & 100.0 / 0.8 \\
+Static graph & 100.0 / 0.4 & 100.0 / 0.8 & 100.0 / 0.8 \\
+Full design & 100.0 / 0.8 & 100.0 / 0.4 & 100.0 / 0.4 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Each cell: Jaccard similarity of the sets of changed nodes for pairs of windows (\%) / how often the most common value difference appears at the most often changed node (\%). 100 / 100 means a fixed, fully predictable difference; random data gives about 0 / 0.4.}
+\end{table}

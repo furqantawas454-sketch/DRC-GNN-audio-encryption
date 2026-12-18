@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Decryption after channel damage: share of wrong decrypted samples and quality in streaming mode.}\label{tab:robust}
+\begin{tabular}{llrrrrr}
+\toprule
+Clip & Damage & Cipher (\%) & Plain, stream (\%) & Plain, file (\%) & SNR (dB) & STOI \\
+\midrule
+SP1 & Gaussian noise, 60 dB & 97.84 & 100.00 & 100.00 & -13.95 & 0.365 \\
+SP1 & Gaussian noise, 40 dB & 99.80 & 100.00 & 100.00 & -13.95 & 0.384 \\
+SP1 & Impulsive errors, 0.01\% of samples & 0.01 & 30.88 & 84.64 & -8.83 & 0.659 \\
+SP1 & Impulsive errors, 0.1\% of samples & 0.10 & 97.44 & 100.00 & -13.83 & 0.370 \\
+SP1 & Cropping (block set to 0), 5\% & 5.00 & 7.68 & 15.36 & -2.81 & 0.935 \\
+SP1 & Cropping (block set to 0), 10\% & 10.00 & 12.80 & 20.48 & -5.01 & 0.899 \\
+SP1 & Cropping (block set to 0), 25\% & 25.00 & 28.16 & 35.84 & -8.44 & 0.801 \\
+SP1 & Packet loss, 1\% of windows & 2.56 & 2.56 & 12.80 & 14.51 & 0.973 \\
+SP1 & Packet loss, 5\% of windows & 5.12 & 5.12 & 25.60 & 13.29 & 0.937 \\
+SP1 & Packet loss, 10\% of windows & 10.24 & 10.24 & 35.84 & 7.99 & 0.868 \\
+MU1 & Gaussian noise, 60 dB & 97.87 & 100.00 & 100.00 & -16.25 & -- \\
+MU1 & Gaussian noise, 40 dB & 99.78 & 100.00 & 100.00 & -16.26 & -- \\
+MU1 & Impulsive errors, 0.01\% of samples & 0.01 & 32.04 & 86.07 & -11.32 & -- \\
+MU1 & Impulsive errors, 0.1\% of samples & 0.10 & 99.07 & 100.00 & -16.22 & -- \\
+MU1 & Cropping (block set to 0), 5\% & 5.00 & 5.11 & 6.97 & -3.35 & -- \\
+MU1 & Cropping (block set to 0), 10\% & 10.00 & 10.22 & 12.07 & -6.34 & -- \\
+MU1 & Cropping (block set to 0), 25\% & 25.00 & 25.08 & 26.94 & -10.23 & -- \\
+MU1 & Packet loss, 1\% of windows & 0.93 & 0.93 & 4.64 & 18.43 & -- \\
+MU1 & Packet loss, 5\% of windows & 5.11 & 5.11 & 21.83 & 14.25 & -- \\
+MU1 & Packet loss, 10\% of windows & 10.22 & 10.22 & 41.80 & 10.50 & -- \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Cipher: share of changed cipher values. Plain: share of wrong decrypted samples in streaming and file mode. SNR and STOI refer to streaming mode; lost windows are muted because the receiver knows which packets are missing. STOI is for speech only.}
+\end{table}

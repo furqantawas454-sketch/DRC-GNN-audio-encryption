@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Rewiring of the graph when part A changes.}\label{tab:rewire}
+\begin{tabular}{lrrrrr}
+\toprule
+Ranking & 1 bit (\%) & 1 bit, min (\%) & 4 bits (\%) & 16 bits (\%) & Overlap (\%) \\
+\midrule
+Dynamic (data-dependent) & 69.18 & 0.93 & 94.10 & 99.31 & 0.200 \\
+Static (key only) & 0.00 & 0.00 & 0.00 & 0.00 & 100.000 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Share of the 2,048 B nodes whose neighbour set changes after 1, 4 or 16 random bit flips in A (300 random windows each). Overlap: mean share of common neighbours of a B node for two unrelated windows (random choice gives 0.195\%).}
+\end{table}

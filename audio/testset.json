@@ -1,0 +1,173 @@
+{
+ "SP1": {
+  "file": "SP1.wav",
+  "desc": "Male read speech (LibriSpeech 5703-47212-0000)",
+  "cat": "Speech",
+  "sr": 16000,
+  "ch": 1,
+  "dur": 10.0,
+  "src": "LibriSpeech, CC BY 4.0"
+ },
+ "SP1s": {
+  "file": "SP1s.wav",
+  "desc": "SP1, first 3 s",
+  "cat": "Speech",
+  "sr": 16000,
+  "ch": 1,
+  "dur": 3.0,
+  "src": "LibriSpeech, CC BY 4.0"
+ },
+ "SP2": {
+  "file": "SP2.wav",
+  "desc": "Female read speech (LibriSpeech 198-209-0000)",
+  "cat": "Speech",
+  "sr": 16000,
+  "ch": 1,
+  "dur": 10.0,
+  "src": "LibriSpeech, CC BY 4.0"
+ },
+ "SP3": {
+  "file": "SP3.wav",
+  "desc": "Spoken digit string 3141592653 (FSDD, 8 kHz)",
+  "cat": "Speech",
+  "sr": 8000,
+  "ch": 1,
+  "dur": 5.51,
+  "src": "FSDD, CC BY-SA 4.0"
+ },
+ "MU1": {
+  "file": "MU1.wav",
+  "desc": "Brahms, Hungarian Dance No. 5 (string orchestra)",
+  "cat": "Music (stereo)",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 10.0,
+  "src": "Musopen, public domain"
+ },
+ "MU2": {
+  "file": "MU2.wav",
+  "desc": "Tchaikovsky, Dance of the Sugar Plum Fairy",
+  "cat": "Music (stereo)",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 10.0,
+  "src": "K. MacLeod, CC BY 3.0"
+ },
+ "MU3": {
+  "file": "MU3.wav",
+  "desc": "Choice, drum and bass stems",
+  "cat": "Music (stereo)",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 10.0,
+  "src": "Admiral Bob, CC BY-NC"
+ },
+ "EN1": {
+  "file": "EN1.wav",
+  "desc": "Dog bark (ESC-50)",
+  "cat": "Environment",
+  "sr": 44100,
+  "ch": 1,
+  "dur": 5.0,
+  "src": "ESC-50, CC BY-NC"
+ },
+ "EN2": {
+  "file": "EN2.wav",
+  "desc": "Rain (ESC-50)",
+  "cat": "Environment",
+  "sr": 44100,
+  "ch": 1,
+  "dur": 5.0,
+  "src": "ESC-50, CC BY-NC"
+ },
+ "EN3": {
+  "file": "EN3.wav",
+  "desc": "Siren (ESC-50)",
+  "cat": "Environment",
+  "sr": 44100,
+  "ch": 1,
+  "dur": 5.0,
+  "src": "ESC-50, CC BY-NC"
+ },
+ "EN4": {
+  "file": "EN4.wav",
+  "desc": "Robin song, stereo",
+  "cat": "Environment",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 2.7,
+  "src": "InspectorJ, CC BY"
+ },
+ "EN5": {
+  "file": "EN5.wav",
+  "desc": "Humpback whale song",
+  "cat": "Environment",
+  "sr": 44100,
+  "ch": 1,
+  "dur": 10.0,
+  "src": "US NPS, public domain"
+ },
+ "LONG": {
+  "file": "LONG.wav",
+  "desc": "Vibe Ace, 60 s stereo (speed test)",
+  "cat": "Music (stereo)",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 60.0,
+  "src": "K. MacLeod, CC BY 3.0"
+ },
+ "SG1": {
+  "file": "SG1.wav",
+  "desc": "Silence (all zeros)",
+  "cat": "Special",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 3.0,
+  "src": "generated"
+ },
+ "SG2": {
+  "file": "SG2.wav",
+  "desc": "1 kHz sine, L = R",
+  "cat": "Special",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 3.0,
+  "src": "generated"
+ },
+ "SG3": {
+  "file": "SG3.wav",
+  "desc": "Linear chirp 50 Hz-15 kHz (R reversed)",
+  "cat": "Special",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 3.0,
+  "src": "generated"
+ },
+ "SG4": {
+  "file": "SG4.wav",
+  "desc": "440 Hz square wave",
+  "cat": "Special",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 3.0,
+  "src": "generated"
+ },
+ "SG5": {
+  "file": "SG5.wav",
+  "desc": "Single impulse",
+  "cat": "Special",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 3.0,
+  "src": "generated"
+ },
+ "SG6": {
+  "file": "SG6.wav",
+  "desc": "White noise, identical channels",
+  "cat": "Special",
+  "sr": 44100,
+  "ch": 2,
+  "dur": 3.0,
+  "src": "generated"
+ }
+}

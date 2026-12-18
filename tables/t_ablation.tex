@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Diffusion after a one-bit change for the full design and its ablations.}\label{tab:ablation}
+\begin{tabular}{lrrrrr}
+\toprule
+Variant & NSCR, 2 half-l. (\%) & 4 half-l. (\%) & 8 half-l. (\%) & Min., 8 half-l. (\%) & Half-layers to full \\
+\midrule
+Full design & 71.89 & 99.998 & 99.9973 & 99.95 & 4 \\
+No readout & 65.67 & 99.996 & 99.9985 & 99.98 & 4 \\
+Static graph & 75.79 & 99.998 & 99.9992 & 99.98 & 4 \\
+Static graph, no readout & 0.28 & 3.504 & 81.3560 & 25.56 & 12 \\
+Independent splits & 43.82 & 82.071 & 98.8468 & 93.07 & 14 \\
+Additive update ($s=1$) & 72.67 & 99.997 & 99.9981 & 99.98 & 4 \\
+Quadratic activation & 74.23 & 99.999 & 99.9969 & 99.98 & 4 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize 64 random windows of 4,096 values, one random bit flipped in each. Full diffusion: every trial reaches NSCR $\ge 99.95$\%. ``--'': not reached within 16 half-layers. The cipher uses 8 half-layers.}
+\end{table}

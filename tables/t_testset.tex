@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Test audio used in the experiments (all 16-bit PCM).}\label{tab:testset}
+\begin{tabular}{lllrrrl}
+\toprule
+ID & Content & Type & Rate (kHz) & Ch. & Dur. (s) & Source, licence \\
+\midrule
+SP1 & Male read speech (LibriSpeech 5703-47212-0000) & Speech & 16 & 1 & 10 & LibriSpeech, CC BY 4.0 \\
+SP1s & SP1, first 3 s & Speech & 16 & 1 & 3 & LibriSpeech, CC BY 4.0 \\
+SP2 & Female read speech (LibriSpeech 198-209-0000) & Speech & 16 & 1 & 10 & LibriSpeech, CC BY 4.0 \\
+SP3 & Spoken digit string 3141592653 (FSDD, 8 kHz) & Speech & 8 & 1 & 5.51 & FSDD, CC BY-SA 4.0 \\
+MU1 & Brahms, Hungarian Dance No. 5 (string orchestra) & Music (stereo) & 44.1 & 2 & 10 & Musopen, public domain \\
+MU2 & Tchaikovsky, Dance of the Sugar Plum Fairy & Music (stereo) & 44.1 & 2 & 10 & K. MacLeod, CC BY 3.0 \\
+MU3 & Choice, drum and bass stems & Music (stereo) & 44.1 & 2 & 10 & Admiral Bob, CC BY-NC \\
+EN1 & Dog bark (ESC-50) & Environment & 44.1 & 1 & 5 & ESC-50, CC BY-NC \\
+EN2 & Rain (ESC-50) & Environment & 44.1 & 1 & 5 & ESC-50, CC BY-NC \\
+EN3 & Siren (ESC-50) & Environment & 44.1 & 1 & 5 & ESC-50, CC BY-NC \\
+EN4 & Robin song, stereo & Environment & 44.1 & 2 & 2.7 & InspectorJ, CC BY \\
+EN5 & Humpback whale song & Environment & 44.1 & 1 & 10 & US NPS, public domain \\
+LONG & Vibe Ace, 60 s stereo (speed test) & Music (stereo) & 44.1 & 2 & 60 & K. MacLeod, CC BY 3.0 \\
+SG1 & Silence (all zeros) & Special & 44.1 & 2 & 3 & generated \\
+SG2 & 1 kHz sine, L = R & Special & 44.1 & 2 & 3 & generated \\
+SG3 & Linear chirp 50 Hz-15 kHz (R reversed) & Special & 44.1 & 2 & 3 & generated \\
+SG4 & 440 Hz square wave & Special & 44.1 & 2 & 3 & generated \\
+SG5 & Single impulse & Special & 44.1 & 2 & 3 & generated \\
+SG6 & White noise, identical channels & Special & 44.1 & 2 & 3 & generated \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Sources: LibriSpeech \cite{panayotov2015}, Free Spoken Digit Dataset \cite{fsdd}, ESC-50 \cite{piczak2015} and librosa examples \cite{mcfee2015}. SG1--SG6 are generated special signals for the chosen-plaintext tests.}
+\end{table}

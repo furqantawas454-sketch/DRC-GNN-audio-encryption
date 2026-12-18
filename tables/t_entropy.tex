@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Entropy and uniformity of the original and cipher audio.}\label{tab:entropy}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Clip & Samples & $H_{16}$ plain & $H_{16}$ cipher & $H_{16}^{*}$ & $H_8$ plain & $H_8$ cipher & $\chi^2$ & Result \\
+\midrule
+SP1 & 160,000 & 13.2039 & 15.6716 & 15.6697$\pm$0.0018 & 7.2198 & 7.99946 & 65024 & Pass \\
+SP1s & 48,000 & 12.7866 & 14.9203 & 14.9157$\pm$0.0040 & 7.1456 & 7.99786 & 65213 & Pass \\
+SP2 & 160,000 & 11.7635 & 15.6687 & 15.6697$\pm$0.0018 & 6.7014 & 7.99941 & 65728 & Pass \\
+SP3 & 44,075 & 11.7504 & 14.8401 & 14.8388$\pm$0.0045 & 6.7395 & 7.99804 & 65266 & Pass \\
+MU1 & 882,000 & 13.4933 & 15.9458 & 15.9458$\pm$0.0003 & 7.3411 & 7.99990 & 65352 & Pass \\
+MU2 & 882,000 & 13.0374 & 15.9455 & 15.9458$\pm$0.0003 & 7.1870 & 7.99989 & 65692 & Pass \\
+MU3 & 882,000 & 11.8745 & 15.9460 & 15.9458$\pm$0.0003 & 6.7047 & 7.99990 & 65202 & Pass \\
+EN1 & 220,500 & 1.1773 & 15.7685 & 15.7680$\pm$0.0015 & 0.7852 & 7.99966 & 65559 & Pass \\
+EN2 & 220,500 & 13.4526 & 15.7687 & 15.7680$\pm$0.0015 & 7.3582 & 7.99955 & 65441 & Pass \\
+EN3 & 220,500 & 14.5340 & 15.7683 & 15.7680$\pm$0.0015 & 7.6677 & 7.99947 & 65693 & Pass \\
+EN4 & 238,018 & 11.8730 & 15.7859 & 15.7868$\pm$0.0010 & 6.6355 & 7.99964 & 65946 & Pass \\
+EN5 & 441,000 & 12.1316 & 15.8882 & 15.8897$\pm$0.0007 & 6.7967 & 7.99979 & 66269 & Fail \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize $H_{16}$: entropy of the 16-bit values. $H_{16}^{*}$: mean $\pm$ s.d. for a random signal of the same length (20 simulations), below 16 for short clips. $H_8$: byte entropy (ideal 8). $\chi^2$: 65,536 bins, critical value 66,131 at $\alpha=0.05$.}
+\end{table}

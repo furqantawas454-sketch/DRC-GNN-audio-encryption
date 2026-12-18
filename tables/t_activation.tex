@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Differential and linear properties of three 16-bit activations (exhaustive).}\label{tab:activation}
+\begin{tabular}{lrrrrr}
+\toprule
+Activation & XOR-DU & Max. DP & Add-DU & NL & Max. bias \\
+\midrule
+GF$(2^{16})$ inversion + rotation (used) & 4 & $2^{-14.0}$ & 12 & 32,512 & $2^{-8.0}$ \\
+three-round ARX & 60 & $2^{-10.1}$ & 36 & 28,160 & $2^{-3.8}$ \\
+quadratic + rotations (first prototype) & 3,072 & $2^{-4.4}$ & 1,575 & 18,432 & $2^{-2.2}$ \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize XOR-DU and Add-DU: largest count in the XOR and additive difference tables over all 65,535 nonzero input differences. Max.\ DP $=$ XOR-DU$/2^{16}$. NL: nonlinearity over all nonzero output masks; Max.\ bias $=|W|_{\max}/2^{17}$.}
+\end{table}

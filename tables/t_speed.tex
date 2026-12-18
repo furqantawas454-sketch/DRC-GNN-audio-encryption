@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Encryption and decryption time and real-time factor (RTF) for several audio formats.}\label{tab:speed}
+\begin{tabular}{llrrrrrr}
+\toprule
+Format & Mode & Enc. 10 s (s) & Dec. 10 s (s) & Enc. 60 s (s) & Dec. 60 s (s) & RTF & Msamples/s \\
+\midrule
+8 kHz mono & stream & 0.105 & 0.103 & 0.494 & 0.537 & 0.0082 & 0.97 \\
+8 kHz mono & file & 0.132 & 0.134 & 0.765 & 0.772 & 0.0128 & 0.63 \\
+16 kHz mono & stream & 0.125 & 0.130 & 1.010 & 1.149 & 0.0168 & 0.95 \\
+16 kHz mono & file & 0.285 & 0.380 & 1.742 & 1.676 & 0.0290 & 0.55 \\
+44.1 kHz stereo & stream & 0.941 & 0.970 & 6.954 & 7.699 & 0.1159 & 0.76 \\
+44.1 kHz stereo & file & 1.368 & 1.613 & 9.339 & 9.782 & 0.1556 & 0.57 \\
+44.1 kHz stereo & stream, constant-time sort & 2.159 & 2.319 & -- & -- & 0.2159 & 0.41 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Best of three runs (two for the constant-time sort); plain Python 3 and NumPy, no compiled code, one process, on the CPU named in Section~\ref{sec:perf}. RTF: encryption time divided by audio duration.}
+\end{table}
